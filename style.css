@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#000;
+    color:white;
+    margin:0;
+    padding:0;
+}
+
+/* Header */
+.header{
+    text-align:center;
+    padding:20px;
+    font-size:28px;
+    letter-spacing:1px;
+}
+
+/* Filter Buttons */
+.filters{
+    text-align:center;
+    margin-bottom:20px;
+}
+.filters button{
+    padding:10px 18px;
+    border:none;
+    margin:5px;
+    cursor:pointer;
+    border-radius:4px;
+    background:#0aff9d;
+    color:#000;
+    font-weight:bold;
+    transition:0.3s;
+}
+.filters button:hover{
+    background:#fff;
+}
+
+/* Gallery Grid */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:15px;
+    padding:20px;
+}
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.4s;
+    cursor:pointer;
+    border:2px solid #0aff9d;
+}
+.gallery img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px #0aff9d;
+}
+
+/* Lightbox */
+.lightbox{
+    display:none;
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+}
+.lightbox img{
+    width:60%;
+    max-height:80%;
+    border-radius:10px;
+    border:3px solid #0aff9d;
+}
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:35px;
+    cursor:pointer;
+}
+.btn{
+    position:absolute;
+    top:50%;
+    font-size:35px;
+    padding:10px;
+    cursor:pointer;
+}
+#prev{ 
+ left:40px;
+}
+#next{    
+right:40px;
+ }

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> Image Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="header"> Image Gallery</div>
+
+<!-- Filters -->
+<div class="filters">
+ <button onclick="filterGallery('all')">All</button>
+ <button onclick="filterGallery('nature')">Nature</button>
+ <button onclick="filterGallery('animals')">Animals</button>
+ <button onclick="filterGallery('birds')">Birds</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+ <img src="nature1.JPEG" class="nature">
+ <img src="nature2.JPEG" class="nature">
+ <img src="nature3.JPEG" class="nature">
+ <img src="animal1.JPEG" class="animals">
+ <img src="animal2.JPEG" class="animals">
+ <img src="animal3.JPEG" class="animals">
+ <img src="bird1.JPEG" class="birds">
+ <img src="bird2.JPEG" class="birds">
+ <img src="bird3.JPEG" class="birds">  
+</div>
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+ <span class="close" onclick="closeLightbox()">
+  <i class="fa-solid fa-xmark"></i> 
+ </span>
+<span class="btn" id="prev" onclick="prevImage()"> 
+  <i class="fa-solid fa-angle-left"></i>  
+</span>
+ <img id="lightboxImg">
+ <span class="btn" id="next" onclick="nextImage()"> 
+  <i class="fa-solid fa-angle-right"></i>  
+ </span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
